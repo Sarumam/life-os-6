@@ -37,3 +37,9 @@ An independent AI builder exploring personal productivity, automation, digital p
 ## Privacy
 
 Personal data, credentials, and private configuration files are not included in this portfolio.
+
+## Application Preview
+
+![Life OS 6.0 Dashboard](dashboard.png)
+
+The Life OS dashboard featuring a Thai-language interface, dark mode, daily planning, and productivity tracking.
